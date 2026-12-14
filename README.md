@@ -69,7 +69,11 @@ tooling), SQL migrations.
 
 ## Screenshots
 
-Anonymised screenshots are in the [`screenshots/`](screenshots/) folder.
+Dashboard in demo mode (all figures are fictitious; site names replaced by "Site A/B/C"):
+
+![Dashboard](screenshots/01-dashboard-demo.png)
+
+All screenshots are in the [`screenshots/`](screenshots/) folder.
 
 ## Private repository – demo on request
 
